@@ -1,40 +1,55 @@
 # Hi, I'm Dev 👋
 
-I'm a first-year BCA student in Navi Mumbai. I build free, open-source software that works offline: no uploads, no accounts, no subscriptions.
+I'm a first-year BCA student in Navi Mumbai. I build software that runs on your own machine: no cloud accounts, no subscriptions.
 
-## 🚀 Projects
+**[devbhamaria.com](https://devbhamaria.com)** · [LinkedIn](https://www.linkedin.com/in/dev-bhamaria-22b1503ab) · [DEV.to](https://dev.to/burthcer) · [Email](mailto:dev.bhamaria@gmail.com)
 
-**[IHatePDF](https://github.com/Burthcer/IHatePDF)** (v1.4.0, still in progress)
+## 🚀 Featured
 
-28 PDF tools that run in the browser or as a Windows app. Files are processed locally with WebAssembly, so nothing is uploaded. In testing, a 35.5 MB scan compressed to 1.95 MB. The [test report](https://github.com/Burthcer/IHatePDF/blob/main/docs/TEST_REPORT.md) lists 80 passing checks and 0 network requests.
+### [IHatePDF](https://github.com/Burthcer/IHatePDF) · v2.2.3
 
-**[Wisperno](https://github.com/Burthcer/Wisperno)**
+28 PDF tools for Windows, plus sending files to a phone over Wi-Fi. Edit the actual text in a PDF, compress to a target size, split, merge, convert and redact. Nothing is uploaded. In testing, a 35.5 MB scan compressed to 1.95 MB against a 2 MB target ([test report](https://github.com/Burthcer/IHatePDF/blob/main/docs/TEST_REPORT.md)).
 
-Offline push-to-talk dictation for Windows. Whisper large-v3-turbo runs on a local GPU, and a small local model cleans up the text. On my RTX 4070 Laptop GPU (8 GB) the default preset takes about 0.82 s per 100 words and uses about 3.5 GB of VRAM. Methods and all presets are in the [benchmarks](https://github.com/Burthcer/Wisperno/blob/main/BENCHMARKS.md).
+**[Download for Windows](https://github.com/Burthcer/IHatePDF/releases/latest/download/IHatePDF-Setup.exe)**
 
-**Smaller projects**
+### [Wisperno Pro](https://github.com/Burthcer/wisperno-pro) · v1.8.2
 
-- [UniDoc Vault](https://github.com/Burthcer/unidoc-vault): client-side document compression and encryption for university admission uploads.
-- [Python Cheat Sheet Central](https://github.com/Burthcer/Python-Html-Cheat-Sheet): an offline-capable PWA dashboard of Python cheat sheets.
+Talk and it types, in any Windows app, with your voice staying on your PC. Cleanup runs on Qwen3 4B on your own graphics card. It has one-click rewrites, a personal dictionary, snippets, a searchable history and live transcription. Needs an NVIDIA card with 6 GB or more.
+
+### [Jarvis](https://github.com/Burthcer/jarvis-offline-assistant) · V4
+
+An offline voice assistant for Windows. Say "Jarvis" and it opens apps, clicks things on screen, sets reminders, remembers facts and drafts replies. No cloud, no account.
+
+### [Wisperno](https://github.com/Burthcer/Wisperno) · v1.0.0
+
+The original offline push-to-talk dictation app. On my RTX 4070 Laptop GPU (8 GB) the default preset takes about 0.82 s per 100 words ([benchmarks](https://github.com/Burthcer/Wisperno/blob/main/BENCHMARKS.md)).
+
+## 🔒 Private projects
+
+The code for these is not public.
+
+| Project | What it is |
+|---|---|
+| **Universal Downloader** (2.4) | Android app that saves videos and music from links, plays them like a music app, and streams without saving. |
+| **TM Reader** | Android tracker and local reader for manga, manhwa, manhua and webtoons. |
+| **Vanguard** | Local OSINT workbench with 40+ modules, no API keys, a Tor option, a pivot graph and a case vault. |
+| **GhostDrop** | Sends a folder from a shared PC to my own Android phone, with no sign-in on the PC. |
+| **Vault Sync** (1.0.0) | One-way notes sync from a Windows laptop to an Android phone over Wi-Fi or Tailscale. |
+| **Advice Log** | Small Rust and Tauri desktop app that turns advice into one next step at a time. |
+| **Robex** (0.1.0) | Plain-English macro automation for Windows, with a global kill switch. |
+
+## 🧰 Smaller public projects
+
+- [UniDoc Vault](https://github.com/Burthcer/unidoc-vault): compresses and encrypts documents in the browser for university admission uploads.
+- [Python Cheat Sheet Central](https://github.com/Burthcer/Python-Html-Cheat-Sheet): an offline-capable PWA of Python cheat sheets.
 
 ## 🛠️ Built with
 
-- **Languages:** TypeScript, JavaScript, Python
-- **Web:** React, Vite, Tailwind CSS, WebAssembly, pdf-lib, pdf.js
-- **Desktop:** Electron, PySide6
+- **Languages:** TypeScript, JavaScript, Python, Kotlin, C#, Rust
+- **Web:** React, Next.js, Vite, Tailwind CSS, WebAssembly, pdf-lib, pdf.js
+- **Desktop and mobile:** Electron, PySide6, Tauri, Jetpack Compose
 - **Local AI:** faster-whisper, llama.cpp, CUDA
 
-## 🌱 What I'm working on
+## ✍️ Writing
 
-- Keeping IHatePDF going: more tools, lower memory use, more tests.
-- Writing up how I test things. Latest: [What happened when I ran my PDF tools on a PC with 1 GB of memory](https://dev.to/burthcer/what-happened-when-i-ran-my-pdf-tools-on-a-pc-with-1-gb-of-memory-3in7)
-
-## 📫 Let's connect
-
-[![Website](https://img.shields.io/badge/WEBSITE-DEVBHAMARIA.COM-8A2BE2?style=for-the-badge&logo=safari&logoColor=white)](https://devbhamaria.com)
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-DEV%20BHAMARIA-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/dev-bhamaria-22b1503ab)
-
-[![DEV](https://img.shields.io/badge/DEV.TO-BURTHCER-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/burthcer)
-
-[![Email](https://img.shields.io/badge/EMAIL-DEV.BHAMARIA@GMAIL.COM-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.bhamaria@gmail.com)
+- [What happened when I ran my PDF tools on a PC with 1 GB of memory](https://dev.to/burthcer/what-happened-when-i-ran-my-pdf-tools-on-a-pc-with-1-gb-of-memory-3in7)
