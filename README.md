@@ -12,9 +12,11 @@ I'm a first-year BCA student in Navi Mumbai. I build software that runs on your 
 
 **[Download for Windows](https://github.com/Burthcer/IHatePDF/releases/latest/download/IHatePDF-Setup.exe)**
 
-### [Wisperno Pro](https://github.com/Burthcer/wisperno-pro) · v1.8.2
+### [Wisperno Pro](https://github.com/Burthcer/wisperno-pro) · v1.8.3
 
 Talk and it types, in any Windows app, with your voice staying on your PC. Cleanup runs on Qwen3 4B on your own graphics card. It has one-click rewrites, a personal dictionary, snippets, a searchable history and live transcription. Needs an NVIDIA card with 6 GB or more.
+
+**[Download for Windows](https://github.com/Burthcer/Wisperno/releases/latest)** (get all five files into one folder, then run the .exe)
 
 ### [Jarvis](https://github.com/Burthcer/jarvis-offline-assistant) · V4
 
