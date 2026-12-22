@@ -12,19 +12,15 @@ I'm a first-year BCA student in Navi Mumbai. I build software that runs on your 
 
 **[Download for Windows](https://github.com/Burthcer/IHatePDF/releases/latest/download/IHatePDF-Setup.exe)**
 
-### [Wisperno Pro](https://github.com/Burthcer/wisperno-pro) · v1.8.3
+### [Wisperno Pro](https://github.com/Burthcer/wisperno-pro) · v1.13.2
 
-Talk and it types, in any Windows app, with your voice staying on your PC. Cleanup runs on Qwen3 4B on your own graphics card. It has one-click rewrites, a personal dictionary, snippets, a searchable history and live transcription. Needs an NVIDIA card with 6 GB or more.
+Talk and it types, in any Windows app. Speech recognition and cleanup (Qwen3 4B) run on your own graphics card, with one-click rewrites, a personal dictionary, snippets, a searchable history and live transcription. There is an Android companion app with a floating bubble and a voice keyboard, which sends your speech only to your own laptop. The PC app needs an NVIDIA card with 6 GB or more.
 
-**[Download for Windows](https://github.com/Burthcer/Wisperno/releases/latest)** (get all five files into one folder, then run the .exe)
+**[Download for Windows and Android](https://github.com/Burthcer/wisperno-pro/releases/latest)** (for Windows, put the .exe and all four .bin files in one folder, then run the .exe)
 
 ### [Jarvis](https://github.com/Burthcer/jarvis-offline-assistant) · V4
 
 An offline voice assistant for Windows. Say "Jarvis" and it opens apps, clicks things on screen, sets reminders, remembers facts and drafts replies. No cloud, no account.
-
-### [Wisperno](https://github.com/Burthcer/Wisperno) · v1.0.0
-
-The original offline push-to-talk dictation app. On my RTX 4070 Laptop GPU (8 GB) the default preset takes about 0.82 s per 100 words ([benchmarks](https://github.com/Burthcer/Wisperno/blob/main/BENCHMARKS.md)).
 
 ## 🔒 Private projects
 
