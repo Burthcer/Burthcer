@@ -1,6 +1,6 @@
 <a href="https://devbhamaria.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Useful software. Yours by default. Dev Bhamaria."></picture></a>
 
-I'm Dev, a first-year BCA student in Navi Mumbai. I make tools that run on your own computer, so your files and your voice stay there. I decide what they do and test them on my laptop, and I use Claude Code to write the code.
+I'm Dev, a first-year BCA student in Navi Mumbai. I make tools that run on your own computer, so your files and your voice stay with you. I decide what they do and test them on my laptop, and I use Claude Code to write the code.
 
 **Click a project to open it:**
 
@@ -9,7 +9,7 @@ I'm Dev, a first-year BCA student in Navi Mumbai. I make tools that run on your 
 
 Edit the real text in a PDF, compress it to a size you pick, split, merge, convert, sign and redact. There is no server behind it. Windows shows a warning when you install it, because the installer isn't code-signed.
 
-- A 10.2 MB scan came out at 1.73 MB when I asked for 2 MB.
+- In a test, a 10.2 MB scan came out at 1.73 MB for a 2 MB target.
 - Moving the app to Rust and Tauri cut the installer from 124 MB to 39 MB.
 
 [See the benchmarks](https://github.com/Burthcer/IHatePDF/blob/main/docs/benchmarks/README.md)
