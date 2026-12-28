@@ -5,7 +5,7 @@ I'm Dev, a first-year BCA student in Navi Mumbai. I make tools that run on your 
 **Click a project to open it:**
 
 <details>
-<summary><b>IHatePDF</b> · <a href="https://github.com/Burthcer/IHatePDF/releases/latest/download/IHatePDF-Setup.exe">Windows</a> · <a href="https://play.google.com/store/apps/details?id=com.ihatepdf.mobile">Google Play</a> · <a href="https://github.com/Burthcer/IHatePDF">code</a><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ihatepdf-dark.svg"><img src="assets/ihatepdf-light.svg" width="100%" alt="IHatePDF: 28 PDF tools, no uploads. On Windows and Android. Click to open."></picture></summary>
+<summary><b>IHatePDF</b> · <a href="https://github.com/Burthcer/IHatePDF/releases/latest/download/IHatePDF-Setup.exe">Windows</a> · <a href="https://play.google.com/store/apps/details?id=com.ihatepdf.mobile">Android</a> · <a href="https://github.com/Burthcer/IHatePDF">code</a><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ihatepdf-dark.svg"><img src="assets/ihatepdf-light.svg" width="100%" alt="IHatePDF: 28 PDF tools, no uploads. On Windows and Android. Click to open."></picture></summary>
 
 Edit the real text in a PDF, compress it to a size you pick, split, merge, convert, sign and redact. There is no server behind it. Windows shows a warning when you install the desktop app, because the installer isn't code-signed.
 
