@@ -1,53 +1,40 @@
-# Hi, I'm Dev 👋
+<a href="https://devbhamaria.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Useful software. Yours by default. Dev Bhamaria."></picture></a>
 
-I'm a first-year BCA student in Navi Mumbai. I build software that runs on your own machine: no cloud accounts, no subscriptions.
+I'm Dev, a first-year BCA student in Navi Mumbai. I make tools that run on your own device, so your files and your voice stay with you. I decide what they do and test them on my laptop, and I use Claude Code to write the code.
 
-**[devbhamaria.com](https://devbhamaria.com)** · [LinkedIn](https://www.linkedin.com/in/dev-bhamaria-22b1503ab) · [DEV.to](https://dev.to/burthcer) · [Email](mailto:dev.bhamaria@gmail.com)
+**Click a project to open it:**
 
-## 🚀 Featured
+<details>
+<summary><b>IHatePDF</b> · <a href="https://github.com/Burthcer/IHatePDF/releases/latest/download/IHatePDF-Setup.exe">Windows</a> · <a href="https://play.google.com/store/apps/details?id=com.ihatepdf.mobile">Android</a> · <a href="https://github.com/Burthcer/IHatePDF">code</a><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ihatepdf-dark.svg"><img src="assets/ihatepdf-light.svg" width="100%" alt="IHatePDF: 28 PDF tools, no uploads. On Windows and Android. Click to open."></picture></summary>
 
-### [IHatePDF](https://github.com/Burthcer/IHatePDF) · v2.2.3
+Edit the real text in a PDF, compress it to a size you pick, split, merge, convert, sign and redact. There is no server behind it. Windows shows a warning when you install the desktop app, because the installer isn't code-signed.
 
-28 PDF tools for Windows, plus sending files to a phone over Wi-Fi. Edit the actual text in a PDF, compress to a target size, split, merge, convert and redact. Nothing is uploaded. In testing, a 35.5 MB scan compressed to 1.95 MB against a 2 MB target ([test report](https://github.com/Burthcer/IHatePDF/blob/main/docs/TEST_REPORT.md)).
+- The Android app is on [Google Play](https://play.google.com/store/apps/details?id=com.ihatepdf.mobile), and it works with the internet off too.
+- In a test, a 10.2 MB scan came out at 1.73 MB for a 2 MB target.
+- Moving the Windows app to Rust and Tauri cut the installer from 124 MB to 39 MB.
 
-**[Download for Windows](https://github.com/Burthcer/IHatePDF/releases/latest/download/IHatePDF-Setup.exe)**
+[See the benchmarks](https://github.com/Burthcer/IHatePDF/blob/main/docs/benchmarks/README.md)
 
-### [Wisperno Pro](https://github.com/Burthcer/wisperno-pro) · v1.13.2
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ihatepdf-screen-dark.webp"><img src="assets/ihatepdf-screen-light.webp" width="100%" alt="The IHatePDF home screen with its list of tools"></picture>
 
-Talk and it types, in any Windows app. Speech recognition and cleanup (Qwen3 4B) run on your own graphics card, with one-click rewrites, a personal dictionary, snippets, a searchable history and live transcription. There is an Android companion app with a floating bubble and a voice keyboard, which sends your speech only to your own laptop. The PC app needs an NVIDIA card with 6 GB or more.
+</details>
 
-**[Download for Windows and Android](https://github.com/Burthcer/wisperno-pro/releases/latest)** (for Windows, put the .exe and all four .bin files in one folder, then run the .exe)
+<details>
+<summary><b>Wisperno Pro</b> · <a href="https://github.com/Burthcer/wisperno-pro/releases/latest">download</a> · <a href="https://github.com/Burthcer/wisperno-pro">code</a><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wisperno-dark.svg"><img src="assets/wisperno-light.svg" width="100%" alt="Wisperno Pro: talk and it types, offline. Click to open."></picture></summary>
 
-### [Jarvis](https://github.com/Burthcer/jarvis-offline-assistant) · V4
+Press `Ctrl` + `Alt`, talk, press it again. Your words are cleaned up and typed into the app you're in. The speech and cleanup models run on your own graphics card.
 
-An offline voice assistant for Windows. Say "Jarvis" and it opens apps, clicks things on screen, sets reminders, remembers facts and drafts replies. No cloud, no account.
+- There is an Android app too, and it sends your speech only to your own laptop.
+- You need Windows 11, an NVIDIA card with 6 GB or more, and room for a 6 GB download.
 
-## 🔒 Private projects
+[How it works](https://github.com/Burthcer/wisperno-pro/blob/main/ADVANCED.md)
 
-The code for these is not public.
+<img src="assets/wisperno-screen.webp" width="100%" alt="Wisperno Pro showing a history of dictations">
 
-| Project | What it is |
-|---|---|
-| **Universal Downloader** (2.4) | Android app that saves videos and music from links, plays them like a music app, and streams without saving. |
-| **TM Reader** | Android tracker and local reader for manga, manhwa, manhua and webtoons. |
-| **Vanguard** | Local OSINT workbench with 40+ modules, no API keys, a Tor option, a pivot graph and a case vault. |
-| **GhostDrop** | Sends a folder from a shared PC to my own Android phone, with no sign-in on the PC. |
-| **Vault Sync** (1.0.0) | One-way notes sync from a Windows laptop to an Android phone over Wi-Fi or Tailscale. |
-| **Advice Log** | Small Rust and Tauri desktop app that turns advice into one next step at a time. |
-| **Robex** (0.1.0) | Plain-English macro automation for Windows, with a global kill switch. |
+</details>
 
-## 🧰 Smaller public projects
+**Learning now:** Python, on top of some C and HTML.<br>
+**Looking for:** an internship from early 2027, remote or around Mumbai, in security or software.<br>
+**Latest post:** [One file is allowed to open a network connection](https://dev.to/burthcer/one-file-is-allowed-to-open-a-network-connection-494), on how my private OSINT tool avoids leaking my real IP.
 
-- [UniDoc Vault](https://github.com/Burthcer/unidoc-vault): compresses and encrypts documents in the browser for university admission uploads.
-- [Python Cheat Sheet Central](https://github.com/Burthcer/Python-Html-Cheat-Sheet): an offline-capable PWA of Python cheat sheets.
-
-## 🛠️ Built with
-
-- **Languages:** TypeScript, JavaScript, Python, Kotlin, C#, Rust
-- **Web:** React, Next.js, Vite, Tailwind CSS, WebAssembly, pdf-lib, pdf.js
-- **Desktop and mobile:** Electron, PySide6, Tauri, Jetpack Compose
-- **Local AI:** faster-whisper, llama.cpp, CUDA
-
-## ✍️ Writing
-
-- [What happened when I ran my PDF tools on a PC with 1 GB of memory](https://dev.to/burthcer/what-happened-when-i-ran-my-pdf-tools-on-a-pc-with-1-gb-of-memory-3in7)
+[devbhamaria.com](https://devbhamaria.com) · [LinkedIn](https://www.linkedin.com/in/dev-bhamaria-22b1503ab) · [DEV.to](https://dev.to/burthcer) · [Email](mailto:dev.bhamaria@gmail.com)
